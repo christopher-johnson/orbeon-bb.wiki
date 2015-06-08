@@ -1,5 +1,6 @@
 ### Change eXist db Port
 * If running from the same machine, and eXist running with jetty, change jetty default port from 8080 (e.g. 8081) in /srv/exist2.2/tools/jetty/etc/jetty.xml
+* <Set name="port"><SystemProperty name="jetty.port" default="8081"/></Set>
 
 ### Install Tomcat 7
 * apt-get install tomcat7
