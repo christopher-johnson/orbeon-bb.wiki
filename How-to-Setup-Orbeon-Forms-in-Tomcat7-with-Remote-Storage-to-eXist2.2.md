@@ -31,10 +31,7 @@
 
 ### Add exist-db data into eXist
 * cd /srv/exist2.2/bin
-* sudo ./client.sh
-* Connect Admin Client to localhost:8081/xmlrpc
-* create user orbeon password "orbeon" (set password in properties-local.xml)
-* Restore data from blumenbach/exist-db
+* ./backup.sh -r /var/lib/tomcat7/webapps/orbeon/WEB-INF/resources/apps/blumenbach/exist-db/2015-06-08.zip -ouri=xmldb:exist://localhost:8080/xmlrpc -u admin -p password
 
 Browse to localhost:8080/orbeon/fr/ 
 
