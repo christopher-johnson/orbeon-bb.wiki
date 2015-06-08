@@ -20,16 +20,21 @@
 * cd orbeon/WEB-INF/resources/apps
 * git clone https://github.com/christopher-johnson/orbeon-bb.git blumenbach
 
-### Copy Local Configuration to Orbeon
+### Edit Local Configuration to Orbeon
 * cd blumenbach/config
+
+#### Change variables (username, password and hostname) in properties-local.xml to match eXistdb 
 * cp properties-local.xml /var/lib/tomcat7/webapps/orbeon/WEB-INF/resources/config
+
+#### if /exist default context has been changed, use local web.xml
 * mv /var/lib/tomcat7/webapps/orbeon/WEB-INF/web.xml web.org
 * cp web.xml /var/lib/tomcat7/webapps/orbeon/WEB-INF
 * service tomcat7 restart
 
-### Add exist-db data into eXist
+### From eXist db instance
+#### Add exist-db data into eXist
 * cd /srv/exist2.2/bin
-* ./backup.sh -r /var/lib/tomcat7/webapps/orbeon/WEB-INF/resources/apps/blumenbach/exist-db/2015-06-08.zip -ouri=xmldb:exist://localhost:8080/xmlrpc -u admin -p password
+* ./backup.sh -r /var/lib/tomcat7/webapps/orbeon/WEB-INF/resources/apps/blumenbach/exist-db/2015-06-08.zip -ouri=xmldb:exist:///xmlrpc -u admin -p password
 
 Browse to localhost:8080/orbeon/fr/ 
 
