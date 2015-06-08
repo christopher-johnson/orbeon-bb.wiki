@@ -60,7 +60,7 @@ a2ensite orbeon.conf
 * cd /srv/exist2.2/bin
 * ./backup.sh -r /var/lib/tomcat7/webapps/orbeon/WEB-INF/resources/apps/blumenbach/exist-db/2015-06-08.zip -ouri=xmldb:exist:///xmlrpc -u admin -p password
 
-Browse to localhost:8080/orbeon/fr/ 
+Browse to $dns_hostname/orbeon/fr/ 
 
 
 
