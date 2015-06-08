@@ -36,6 +36,25 @@
 * cp web.xml /var/lib/tomcat7/webapps/orbeon/WEB-INF
 * service tomcat7 restart
 
+### Setup Reverse Proxy for Apache
+    
+apt-get install apache2    
+a2enmod proxy_http    
+*** orbeon.conf ***
+    
+    `<VirtualHost *:80>      
+      ServerName orbeon.wmflabs.org       
+      ServerAlias *.wmflabs.org     
+      ProxyRequests off     
+      ProxyPreserveHost on      
+      ProxyPass / http://localhost:8080/      
+      ProxyPassReverse / http://localhost:8080/          
+    </VirtualHost>    
+      LogLevel debug` 
+   
+*** end orbeon.conf ***    
+a2ensite orbeon.conf
+
 ### From eXist db instance
 #### Add exist-db data into eXist
 * cd /srv/exist2.2/bin
@@ -46,4 +65,3 @@ Browse to localhost:8080/orbeon/fr/
 
 
  
-
