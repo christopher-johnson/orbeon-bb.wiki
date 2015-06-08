@@ -9,9 +9,11 @@
 * cd /tmp
 * wget https://github.com/orbeon/orbeon-forms/releases/download/tag-release-4.9-ce/orbeon-4.9.0.201505052329-CE.zip 
 * unzip orbeon-4.9.0.201505052329-CE.zip
-* mv orbeon* orbeon
+* mv orbeon-4.9.0.201505052329-CE orbeon
 * cp ./orbeon/orbeon.war /var/lib/tomcat7/webapps
 * cd /var/lib/tomcat7/webapps
+* mkdir orbeon
+* cd orbeon
 * jar xvf orbeon.war
 
 ### Add Blumenbach Application
