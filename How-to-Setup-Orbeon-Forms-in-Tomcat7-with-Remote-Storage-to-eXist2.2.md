@@ -2,6 +2,11 @@
 * If running from the same machine, and eXist running with jetty, change jetty default port from 8080 (e.g. 8081) in /srv/exist2.2/tools/jetty/etc/jetty.xml
 * <Set name="port"><SystemProperty name="jetty.port" default="8081"/></Set>
 
+### Install Oracle Java8
+add-apt-repository ppa:webupd8team/java
+apt-get update
+apt-get install oracle-java8-installer
+
 ### Install Tomcat 7
 * apt-get install tomcat7
 
@@ -23,10 +28,10 @@
 ### Edit Local Configuration to Orbeon
 * cd blumenbach/config
 
-#### Change variables (username, password and hostname) in properties-local.xml to match eXistdb 
+##### Change variables (username, password and hostname) in properties-local.xml to match eXistdb 
 * cp properties-local.xml /var/lib/tomcat7/webapps/orbeon/WEB-INF/resources/config
 
-#### if /exist default context has been changed, use local web.xml
+##### if /exist default context has been changed, use local web.xml
 * mv /var/lib/tomcat7/webapps/orbeon/WEB-INF/web.xml web.org
 * cp web.xml /var/lib/tomcat7/webapps/orbeon/WEB-INF
 * service tomcat7 restart
@@ -41,5 +46,4 @@ Browse to localhost:8080/orbeon/fr/
 
 
  
-
 
