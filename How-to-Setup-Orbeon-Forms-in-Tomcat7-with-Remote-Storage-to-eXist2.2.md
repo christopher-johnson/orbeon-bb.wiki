@@ -23,9 +23,7 @@
 ### Copy Local Configuration to Orbeon
 * cd blumenbach/config
 * cp properties-local.xml /var/lib/tomcat7/webapps/orbeon/WEB-INF/resources/config
-* mv /var/lib/tomcat7/webapps/orbeon/WEB-INF/exist-conf.xml exist-conf.org
 * mv /var/lib/tomcat7/webapps/orbeon/WEB-INF/web.xml web.org
-* cp exist-conf.xml /var/lib/tomcat7/webapps/orbeon/WEB-INF
 * cp web.xml /var/lib/tomcat7/webapps/orbeon/WEB-INF
 * service tomcat7 restart
 
