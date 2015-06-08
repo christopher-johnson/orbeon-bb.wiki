@@ -3,9 +3,9 @@
 * <Set name="port"><SystemProperty name="jetty.port" default="8081"/></Set>
 
 ### Install Oracle Java8
-add-apt-repository ppa:webupd8team/java
-apt-get update
-apt-get install oracle-java8-installer
+* add-apt-repository ppa:webupd8team/java
+* apt-get update
+* apt-get install oracle-java8-installer
 
 ### Install Tomcat 7
 * apt-get install tomcat7
